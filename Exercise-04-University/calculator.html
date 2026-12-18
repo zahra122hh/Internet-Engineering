@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ماشین حساب | تمرین چهارم</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/calculator.js" defer></script>
+</head>
+<body>
+  <main class="container page">
+    <a class="back-link" href="index.html">← بازگشت به صفحه اصلی</a>
+    <section class="panel calculator-panel">
+      <span class="eyebrow">Exercise 04 · Task 01</span>
+      <h1>ماشین حساب</h1>
+      <p class="subtitle">دو عدد وارد کنید، عملگر را انتخاب کنید و نتیجه را ببینید.</p>
+
+      <form id="calculatorForm" class="calculator-form">
+        <label for="firstNumber">عدد اول</label>
+        <input id="firstNumber" type="number" step="any" placeholder="مثلاً ۱۲" required>
+
+        <label for="operator">عملگر</label>
+        <select id="operator" required>
+          <option value="+">جمع (+)</option>
+          <option value="-">تفریق (−)</option>
+          <option value="*">ضرب (×)</option>
+          <option value="/">تقسیم (÷)</option>
+        </select>
+
+        <label for="secondNumber">عدد دوم</label>
+        <input id="secondNumber" type="number" step="any" placeholder="مثلاً ۳" required>
+
+        <button class="primary-button" type="submit">محاسبه نتیجه</button>
+        <button class="secondary-button" type="reset" id="clearButton">پاک کردن</button>
+      </form>
+
+      <div id="result" class="result" aria-live="polite">نتیجه محاسبه اینجا نمایش داده می‌شود.</div>
+    </section>
+  </main>
+</body>
+</html>

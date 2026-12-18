@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لیست کارها | تمرین چهارم</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/todo.js" defer></script>
+</head>
+<body>
+  <main class="container page">
+    <a class="back-link" href="index.html">← بازگشت به صفحه اصلی</a>
+    <section class="panel todo-panel">
+      <span class="eyebrow">Exercise 04 · Task 02</span>
+      <h1>لیست کارهای من</h1>
+      <p class="subtitle">کارهایت را بنویس و با افزودن، آن‌ها را به فهرست اضافه کن.</p>
+
+      <form id="todoForm" class="todo-form">
+        <input id="todoInput" type="text" placeholder="مثلاً مطالعه فصل اول..." autocomplete="off" aria-label="عنوان کار">
+        <button class="add-button" type="submit" aria-label="افزودن کار">+</button>
+      </form>
+
+      <div class="list-heading">
+        <h2>کارهای من</h2>
+        <span id="taskCount" class="task-count">۰ کار</span>
+      </div>
+      <ul id="todoList" class="todo-list"></ul>
+      <p id="emptyMessage" class="empty-message">هنوز کاری اضافه نکرده‌ای.</p>
+    </section>
+  </main>
+</body>
+</html>
